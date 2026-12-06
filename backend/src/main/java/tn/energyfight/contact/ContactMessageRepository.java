@@ -1,0 +1,14 @@
+package tn.energyfight.contact;
+
+import org.springframework.data.domain.Page;
+import org.springframework.data.domain.Pageable;
+import org.springframework.data.jpa.repository.JpaRepository;
+
+import java.util.List;
+
+public interface ContactMessageRepository extends JpaRepository<ContactMessage, Long> {
+    Page<ContactMessage> findAllByOrderByCreatedAtDesc(Pageable pageable);
+    Page<ContactMessage> findByStatusOrderByCreatedAtDesc(ContactMessage.Status status, Pageable pageable);
+    long countByStatus(ContactMessage.Status status);
+    List<ContactMessage> findTop5ByOrderByCreatedAtDesc();
+}

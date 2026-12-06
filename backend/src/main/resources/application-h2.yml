@@ -1,0 +1,11 @@
+# Optional local profile when PostgreSQL is not yet configured locally.
+# Uses file-backed H2 in PostgreSQL compatibility mode with the exact same Flyway SQL migrations.
+spring:
+  datasource:
+    url: jdbc:h2:file:./data/energy_fight_local;MODE=PostgreSQL;DATABASE_TO_LOWER=TRUE;DEFAULT_NULL_ORDERING=HIGH;AUTO_SERVER=TRUE
+    username: sa
+    password: ""
+    driver-class-name: org.h2.Driver
+  jpa:
+    hibernate:
+      ddl-auto: validate

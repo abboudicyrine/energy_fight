@@ -1,0 +1,15 @@
+logging:
+  level:
+    tn.energyfight: DEBUG
+    org.springframework.security: INFO
+
+server:
+  servlet:
+    session:
+      cookie:
+        secure: false
+        same-site: lax
+
+springdoc:
+  swagger-ui:
+    enabled: true

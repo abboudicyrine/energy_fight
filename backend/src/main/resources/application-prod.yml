@@ -1,0 +1,18 @@
+logging:
+  level:
+    tn.energyfight: INFO
+    org.springframework.security: WARN
+
+server:
+  forward-headers-strategy: framework
+  servlet:
+    session:
+      cookie:
+        secure: ${SESSION_COOKIE_SECURE:true}
+        same-site: ${SESSION_COOKIE_SAMESITE:lax}
+
+springdoc:
+  swagger-ui:
+    enabled: false
+  api-docs:
+    enabled: false

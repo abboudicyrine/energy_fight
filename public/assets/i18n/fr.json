@@ -1,0 +1,316 @@
+{
+  "meta": {
+    "title": "ENERGY FIGHT — Salle de Sport & Sports de Combat | El Mourouj 6, Tunisie",
+    "description": "ENERGY FIGHT à El Mourouj 6, Tunisie : salle de sport, musculation, fitness, cardio et sports de combat dans une atmosphère sportive exigeante et motivante."
+  },
+  "common": {
+    "skipToContent": "Aller au contenu principal",
+    "joinClub": "Rejoindre le club",
+    "discoverGym": "Découvrir la salle",
+    "learnMore": "En savoir plus",
+    "contactUs": "Nous contacter",
+    "followInstagram": "Suivre @energyfight6",
+    "getDirections": "Obtenir l'itinéraire",
+    "callNow": "Appeler maintenant",
+    "backToTop": "Retour en haut",
+    "close": "Fermer",
+    "previous": "Précédent",
+    "next": "Suivant",
+    "all": "Tout",
+    "illustrativeBadge": "Visuel illustratif",
+    "demoBanner": "Version démonstration V1 — Visuels sportifs temporaires en attente des photos officielles d'Energy Fight.",
+    "toConfirmBadge": "Activité à confirmer au club",
+    "comingSoon": "Bientôt disponible",
+    "locationShort": "El Mourouj 6, Tunisie",
+    "openMenu": "Ouvrir le menu",
+    "closeMenu": "Fermer le menu",
+    "languageSelector": "Choisir la langue"
+  },
+  "nav": {
+    "home": "Accueil",
+    "about": "À propos",
+    "activities": "Activités",
+    "schedule": "Planning",
+    "pricing": "Abonnements",
+    "gallery": "Galerie",
+    "contact": "Contact"
+  },
+  "hero": {
+    "badge": "El Mourouj 6 · Tunisie",
+    "eyebrow": "ENERGY FIGHT",
+    "headlineLine1": "DÉPASSE",
+    "headlineLine2": "TES LIMITES.",
+    "subheadline": "Plus qu'une salle de sport, un état d'esprit.",
+    "description": "Transforme ton énergie en force et atteins tes objectifs à El Mourouj 6.",
+    "ctaPrimary": "Rejoindre le club",
+    "ctaSecondary": "Découvrir la salle",
+    "scrollCue": "Explorer le club",
+    "pillars": {
+      "mindset": "Mental & Discipline",
+      "combat": "Combat & Force",
+      "community": "Communauté El Mourouj 6"
+    }
+  },
+  "about": {
+    "eyebrow": "Bienvenue chez Energy Fight",
+    "title": "L'EXIGENCE AU SERVICE DE TON ÉNERGIE",
+    "lead": "À El Mourouj 6, Energy Fight rassemble celles et ceux qui refusent la routine et choisissent la progression, la rigueur et le dépassement de soi.",
+    "body": "Pensé comme un véritable repère sportif mêlant musculation, préparation physique et culture combat, le club mise sur un environnement motivant, un accompagnement humain et une communauté soudée où chaque séance compte.",
+    "cta": "Découvrir nos espaces",
+    "values": {
+      "spiritTitle": "L'Esprit du Club",
+      "spiritDesc": "Un cadre sérieux et stimulant où l'intensité rime avec respect et bienveillance.",
+      "environmentTitle": "Environnement Sportif",
+      "environmentDesc": "Une atmosphère pensée pour la concentration, l'effort et la constance.",
+      "guidanceTitle": "Accompagnement Sportif",
+      "guidanceDesc": "Progresser à ton rythme, du premier entraînement jusqu'aux objectifs les plus ambitieux.",
+      "communityTitle": "Esprit Communautaire",
+      "communityDesc": "Une énergie collective portée par des adhérents motivés à El Mourouj 6."
+    }
+  },
+  "activities": {
+    "eyebrow": "Disciplines & Entraînements",
+    "title": "TROUVE TON TERRAIN D'EXPRESSION",
+    "subtitle": "Un aperçu des univers sportifs phares de notre direction club — la liste définitive des disciplines et créneaux est confirmée directement auprès d'Energy Fight.",
+    "filterAll": "Toutes",
+    "filterStrength": "Force & Fitness",
+    "filterCombat": "Combat",
+    "filterCardio": "Cardio",
+    "filterCoaching": "Coaching & Groupes",
+    "modalHighlights": "Points clés de l'entraînement",
+    "modalDisclaimer": "Les modalités exactes, créneaux et disponibilités de cette discipline sont confirmés directement auprès du club Energy Fight à El Mourouj 6.",
+    "modalCta": "Demander des informations",
+    "intensity": {
+      "moderate": "Intensité modérée",
+      "high": "Haute intensité",
+      "intense": "Intensité combat"
+    }
+  },
+  "equipment": {
+    "eyebrow": "Espaces & Équipements",
+    "title": "DES ZONES PENSÉES POUR L'EFFORT",
+    "subtitle": "Aperçu illustratif des univers d'entraînement clés. Ces visuels seront remplacés par les photographies réelles des équipements d'Energy Fight dès réception.",
+    "illustrativeNote": "Visuels d'ambiance temporaires — Les installations réelles seront présentées dès l'intégration des photos officielles.",
+    "equipmentHeading": "Points forts de l'espace"
+  },
+  "programs": {
+    "eyebrow": "Programmes Sportifs",
+    "title": "UN CAP CLAIR POUR CHAQUE OBJECTIF",
+    "subtitle": "Que tu recherches la puissance, la maîtrise en combat ou une remise en forme durable, structure ton parcours avec méthode.",
+    "cta": "Choisir cet objectif"
+  },
+  "whyUs": {
+    "eyebrow": "Pourquoi Energy Fight ?",
+    "title": "CE QUI FAIT LA DIFFÉRENCE",
+    "subtitle": "Pas de promesses creuses : une culture d'entraînement authentique, exigeante et accessible à El Mourouj 6.",
+    "items": {
+      "envTitle": "Environnement Motivant",
+      "envDesc": "Un espace qui donne immédiatement envie de se concentrer et de donner le meilleur de soi.",
+      "coachTitle": "Accompagnement Sportif",
+      "coachDesc": "Des conseils concrets pour progresser proprement, améliorer sa technique et rester régulier.",
+      "diversityTitle": "Diversité des Entraînements",
+      "diversityDesc": "Allier renforcement, cardio et esprit combat pour un physique complet et résilient.",
+      "communityTitle": "Esprit Communautaire",
+      "communityDesc": "Une atmosphère respectueuse où débutants et confirmés s'encouragent mutuellement.",
+      "locationTitle": "Accessibilité à El Mourouj 6",
+      "locationDesc": "Un club de proximité ancré à El Mourouj 6, Ben Arous, pour faciliter la régularité toute l'année."
+    }
+  },
+  "schedule": {
+    "eyebrow": "Planning des Cours",
+    "title": "ORGANISE TA SEMAINE",
+    "subtitle": "Retrouve les horaires hebdomadaires du lundi au dimanche, filtrables par discipline.",
+    "emptyTitle": "Planning bientôt disponible",
+    "emptyDesc": "Les horaires officiels des cours et créneaux d'ouverture d'Energy Fight seront publiés ici très prochainement. Suis @energyfight6 sur Instagram ou contacte-nous pour connaître les derniers créneaux.",
+    "allActivities": "Toutes les activités",
+    "noSessionDay": "Aucune séance programmée ce jour.",
+    "days": {
+      "mon": "Lundi",
+      "tue": "Mardi",
+      "wed": "Mercredi",
+      "thu": "Jeudi",
+      "fri": "Vendredi",
+      "sat": "Samedi",
+      "sun": "Dimanche"
+    }
+  },
+  "coaches": {
+    "eyebrow": "L'Équipe",
+    "title": "NOS COACHS",
+    "subtitle": "Des professionnels passionnés qui t'accompagnent sur chaque séance."
+  },
+  "pricing": {
+    "eyebrow": "Abonnements & Tarifs",
+    "title": "INVESTIS DANS TA PROGRESSION",
+    "subtitle": "Des formules pensées pour s'adapter à ton rythme d'entraînement.",
+    "currency": "TND",
+    "subscribe": "S'inscrire",
+    "popular": "Recommandé",
+    "emptyTitle": "Contactez-nous pour connaître nos tarifs",
+    "emptyDesc": "Les formules d'abonnement (mensuel, trimestriel, semestriel, annuel et offres spéciales) sont communiquées directement par l'équipe Energy Fight.",
+    "emptyCta": "Demander les tarifs",
+    "tiersPreview": {
+      "monthly": "Mensuel",
+      "quarterly": "Trimestriel",
+      "semiannual": "Semestriel",
+      "annual": "Annuel"
+    },
+    "priceOnRequest": "Sur demande"
+  },
+  "gallery": {
+    "eyebrow": "Galerie Visuelle",
+    "title": "IMMERSION DANS L'UNIVERS",
+    "subtitle": "Sélection de photographies sportives illustratives (V1) en attendant les photos officielles de la salle Energy Fight.",
+    "zoomIn": "Agrandir",
+    "zoomOut": "Réduire",
+    "photoCount": "visuels",
+    "categories": {
+      "all": "Tout",
+      "salle": "La Salle",
+      "musculation": "Musculation",
+      "boxe": "Boxe",
+      "sports-combat": "Sports de Combat",
+      "cardio": "Cardio",
+      "fitness": "Fitness"
+    }
+  },
+  "news": {
+    "eyebrow": "Actualités & Communauté",
+    "title": "SUIS L'ÉNERGIE SUR INSTAGRAM",
+    "subtitle": "Retrouve la vie du club, les annonces officielles et les moments forts directement sur le compte Instagram d'Energy Fight.",
+    "instagramBadge": "Compte Instagram Officiel",
+    "instagramTitle": "@energyfight6",
+    "instagramDesc": "Horaires actualisés, nouveautés du club, coulisses des séances et annonces pour la communauté d'El Mourouj 6.",
+    "instagramCta": "Ouvrir Instagram"
+  },
+  "testimonials": {
+    "eyebrow": "Témoignages",
+    "title": "AVIS DES ADHÉRENTS",
+    "subtitle": "La parole à la communauté Energy Fight."
+  },
+  "faq": {
+    "eyebrow": "Questions Fréquentes",
+    "title": "TOUT SAVOIR AVANT DE COMMENCER",
+    "subtitle": "Des réponses claires basées sur les informations confirmées du club.",
+    "items": [
+      {
+        "q": "Comment s'inscrire chez Energy Fight ?",
+        "a": "Tu peux préparer ta demande via le formulaire de contact ci-dessous ou écrire directement au club sur Instagram (@energyfight6). L'équipe te guidera sur les modalités d'inscription sur place à El Mourouj 6."
+      },
+      {
+        "q": "Quels sont les tarifs des abonnements ?",
+        "a": "Les tarifs officiels en TND ne sont pas encore publiés en ligne. Contacte-nous directement ou rends-toi au club pour connaître les formules disponibles (mensuel, trimestriel, semestriel, annuel et offres en cours)."
+      },
+      {
+        "q": "Quels sont les horaires d'ouverture et du planning ?",
+        "a": "Les horaires détaillés et le planning hebdomadaire des cours seront affichés sur le site dès leur validation officielle. En attendant, retrouve les annonces à jour sur Instagram @energyfight6."
+      },
+      {
+        "q": "Quelles activités sont proposées ?",
+        "a": "Le site présente les grands univers sportifs (musculation, fitness, cardio, boxe, sports de combat, coaching). La liste exacte des activités et créneaux disponibles est confirmée directement par l'équipe du club."
+      },
+      {
+        "q": "Comment contacter la salle ?",
+        "a": "Tu peux joindre Energy Fight via le compte Instagram officiel @energyfight6 ou préparer ton message dans la section Contact. Le numéro de téléphone et WhatsApp seront activés dès confirmation."
+      },
+      {
+        "q": "Où se trouve Energy Fight ?",
+        "a": "Energy Fight est situé à El Mourouj 6, gouvernorat de Ben Arous, Tunisie. Utilise le bouton « Obtenir l'itinéraire » dans la section Contact pour ouvrir la zone sur Google Maps."
+      }
+    ]
+  },
+  "contact": {
+    "eyebrow": "Contact & Localisation",
+    "title": "PASSE À L'ACTION",
+    "subtitle": "Une question sur les abonnements, les activités ou une visite à El Mourouj 6 ? Écris-nous en quelques secondes.",
+    "infoTitle": "Coordonnées du club",
+    "addressLabel": "Localisation",
+    "phoneLabel": "Téléphone",
+    "whatsappLabel": "WhatsApp",
+    "hoursLabel": "Horaires d'ouverture",
+    "socialsLabel": "Réseaux officiels",
+    "phonePending": "Numéro communiqué prochainement",
+    "hoursPending": "Horaires bientôt disponibles",
+    "mapTitle": "Localisation El Mourouj 6, Ben Arous, Tunisie",
+    "mapNote": "Zone générale El Mourouj 6 — L'adresse exacte sera affichée dès confirmation.",
+    "formTitle": "Envoyer un message au club",
+    "formSubtitleWhatsApp": "Sans backend : ton message est préparé automatiquement pour WhatsApp.",
+    "formSubtitleFallback": "Sans backend : prépare ton message ici, copie-le en un clic et envoie-le directement sur Instagram @energyfight6 (WhatsApp s'activera dès que le numéro officiel sera configuré).",
+    "fields": {
+      "fullName": "Nom et prénom",
+      "fullNamePlaceholder": "Ex. Youssef Ben Ali",
+      "phone": "Téléphone",
+      "phonePlaceholder": "Ex. +216 XX XXX XXX",
+      "activity": "Activité souhaitée",
+      "activityPlaceholder": "Sélectionner une activité",
+      "activityGeneral": "Renseignement général / Visite du club",
+      "message": "Message",
+      "messagePlaceholder": "Parle-nous de ton objectif, de tes disponibilités ou de tes questions..."
+    },
+    "validation": {
+      "nameRequired": "Merci d'indiquer ton nom et prénom (minimum 2 caractères).",
+      "phoneRequired": "Merci d'indiquer un numéro de téléphone valide.",
+      "activityRequired": "Merci de choisir un sujet ou une activité.",
+      "messageRequired": "Merci d'écrire un court message (minimum 10 caractères)."
+    },
+    "submitWhatsApp": "Envoyer via WhatsApp",
+    "submitPrepare": "Préparer & Copier pour Instagram",
+    "successWhatsApp": "Redirection vers WhatsApp avec ton message pré-rempli.",
+    "successCopied": "Message copié ! Tu peux le coller directement dans un message Instagram à @energyfight6.",
+    "openInstagramDm": "Ouvrir @energyfight6"
+  },
+  "footer": {
+    "tagline": "Plus qu'une salle de sport, un état d'esprit. Force, discipline et communauté à El Mourouj 6, Tunisie.",
+    "navHeading": "Navigation",
+    "contactHeading": "Localisation & Contact",
+    "socialsHeading": "Suivre le club",
+    "legalLink": "Mentions légales & Notice V1",
+    "rights": "Tous droits réservés.",
+    "illustrativeFooter": "Version V1 — Photographies sportives illustratives temporaires (Unsplash / Pexels) en attente des visuels officiels."
+  },
+  "legal": {
+    "eyebrow": "Informations & Transparence",
+    "title": "MENTIONS LÉGALES & NOTICE V1",
+    "backHome": "Retour à l'accueil",
+    "clubSectionTitle": "Éditeur du site",
+    "clubSectionBody": "Ce site vitrine présente ENERGY FIGHT, salle de sport située à El Mourouj 6, Ben Arous, Tunisie. Compte Instagram officiel : @energyfight6.",
+    "visualsSectionTitle": "Statut des photographies (Version V1)",
+    "visualsSectionBody": "Dans l'attente de la remise des photographies officielles du club, cette version inclut des visuels sportifs libres de droits (Unsplash License et Pexels License) explicitement identifiés comme temporaires. Aucune personne photographiée n'est présentée comme coach ou adhérent d'Energy Fight.",
+    "dataSectionTitle": "Données personnelles",
+    "dataSectionBody": "Les données saisies dans les formulaires de contact et de préinscription sont enregistrées de manière sécurisée dans la base du club uniquement pour traiter votre demande."
+  },
+  "api": {
+    "loading": "Chargement des données du club...",
+    "errorTitle": "Service temporairement indisponible",
+    "errorDesc": "Impossible de joindre le serveur Energy Fight pour le moment. Vérifie la connexion et réessaie.",
+    "retry": "Réessayer",
+    "emptyActivities": "Les disciplines officielles seront bientôt publiées par l'équipe Energy Fight.",
+    "submitting": "Envoi en cours...",
+    "submitError": "L'envoi a échoué. Vérifie les champs et réessaie.",
+    "consentLabel": "J'accepte que mes coordonnées soient utilisées par Energy Fight uniquement pour répondre à ma demande.",
+    "consentRequired": "Votre consentement est requis pour envoyer cette demande.",
+    "emailOptional": "E-mail (facultatif)",
+    "emailPlaceholder": "Ex. nom@exemple.tn",
+    "emailInvalid": "Merci d'indiquer une adresse e-mail valide."
+  },
+  "registration": {
+    "eyebrow": "Préinscription en ligne",
+    "title": "REJOINDRE ENERGY FIGHT",
+    "subtitle": "Remplis cette demande rapide pour être recontacté par l'équipe Energy Fight à El Mourouj 6.",
+    "disclaimer": "Cette préinscription enregistre votre demande auprès du club : elle ne constitue pas un abonnement payé ni un compte adhérent automatique.",
+    "activityOptional": "Activité souhaitée (facultatif)",
+    "planOptional": "Abonnement souhaité (facultatif)",
+    "noneSelected": "Aucune préférence pour le moment",
+    "messageOptional": "Message ou objectifs (facultatif)",
+    "submit": "Envoyer ma préinscription",
+    "successTitle": "Préinscription enregistrée !",
+    "successDesc": "Votre demande a bien été transmise à l'équipe Energy Fight. Nous vous contacterons prochainement.",
+    "referenceLabel": "Référence"
+  },
+  "contactLive": {
+    "formSubtitle": "Votre message est enregistré directement par l'équipe Energy Fight.",
+    "submit": "Envoyer le message",
+    "successTitle": "Message envoyé !",
+    "successDesc": "Votre message a bien été enregistré. L'équipe Energy Fight vous répondra rapidement."
+  }
+}
